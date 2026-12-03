@@ -31,7 +31,7 @@ A JavaScript (Node.js + Express + Vanilla JS) web application where users can up
 ## Screenshots of the 5 Test Questions
 
 **1. What was the total energy consumption of the building in Q3 2026?**
-![Q1](screenshots/untitled.png)
+![Q1](screenshots/scr1.png)
 
 **2. Which system used the most energy, and what was its share?**
 ![Q2](screenshots/scr2.png)
